@@ -42,12 +42,14 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 | Project | Contribution |
 | --- | --- |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): rig export keeps a member's compaction strategy, mechanic and cold start](https://github.com/mvschwarz/openrig/pull/4116) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): size workflow table cells in terminal columns](https://github.com/mvschwarz/openrig/pull/3854) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when more commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/3853) |
 | [roboflow/trackers](https://github.com/roboflow/trackers) | [fix(cli): describe commands and options in --help from their docstrings](https://github.com/roboflow/trackers/pull/670) |
 | [roboflow/trackers](https://github.com/roboflow/trackers) | [fix(eval): score a results file with no rows instead of aborting](https://github.com/roboflow/trackers/pull/659) |
 | [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): preserve inherited aliases past erased class fields](https://github.com/morluto/rea/pull/5040) |
 | [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): report path data records as route candidates](https://github.com/morluto/rea/pull/6360) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): size workflow table cells in terminal columns](https://github.com/mvschwarz/openrig/pull/3854) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when more commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/3853) |
 | [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | [Fix CombinedLoader max_size_cycle with empty iterable](https://github.com/Lightning-AI/pytorch-lightning/pull/21894) |
 | [roboflow/supervision](https://github.com/roboflow/supervision) | [fix(metrics): evaluate compact masks without full-image arrays](https://github.com/roboflow/supervision/pull/3000) |
 | [roboflow/supervision](https://github.com/roboflow/supervision) | [fix(detection): preserve class IDs in low-bit grayscale PNGs](https://github.com/roboflow/supervision/pull/2999) |
@@ -125,8 +127,6 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [colmap/colmap](https://github.com/colmap/colmap) | [Preserve target coordinates when downsampling homography warps](https://github.com/colmap/colmap/pull/4880) |
 | [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: avoid padding divisible dimensions in CLAHE](https://github.com/opencv/opencv/pull/30304) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): accept a rig name in rig snapshot, snapshot list, export and restore --rig](https://github.com/mvschwarz/openrig/pull/1681) |
-| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Preserve floating-point SAM mask prompt logits](https://github.com/ultralytics/ultralytics/pull/26794) |
-| [roboflow/supervision](https://github.com/roboflow/supervision) | [fix(detection): prevent float16 overflow in box areas](https://github.com/roboflow/supervision/pull/2764) |
 
 <details>
 <summary><strong>Active pull requests (3)</strong></summary>
