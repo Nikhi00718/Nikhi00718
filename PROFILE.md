@@ -42,8 +42,8 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 | Project | Contribution |
 | --- | --- |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): rig export keeps a member's compaction strategy, mechanic and cold start](https://github.com/mvschwarz/openrig/pull/4116) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): size workflow table cells in terminal columns](https://github.com/mvschwarz/openrig/pull/3854) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when more commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/3853) |
 | [roboflow/trackers](https://github.com/roboflow/trackers) | [fix(cli): describe commands and options in --help from their docstrings](https://github.com/roboflow/trackers/pull/670) |
