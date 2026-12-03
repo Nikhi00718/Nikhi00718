@@ -42,8 +42,9 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 | Project | Contribution |
 | --- | --- |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): rig export keeps a member's compaction strategy, mechanic and cold start](https://github.com/mvschwarz/openrig/pull/4116) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Stop AutoBatch probing larger batches once one exceeds GPU memory](https://github.com/ultralytics/ultralytics/pull/27481) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): rig export keeps a member's compaction strategy, mechanic and cold start](https://github.com/mvschwarz/openrig/pull/4116) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): size workflow table cells in terminal columns](https://github.com/mvschwarz/openrig/pull/3854) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when more commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/3853) |
 | [roboflow/trackers](https://github.com/roboflow/trackers) | [fix(cli): describe commands and options in --help from their docstrings](https://github.com/roboflow/trackers/pull/670) |
@@ -125,14 +126,13 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): recover workflow wakes through their durable intents](https://github.com/mvschwarz/openrig/pull/1582) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): reject independent readiness changes before compaction](https://github.com/mvschwarz/openrig/pull/1368) |
 | [colmap/colmap](https://github.com/colmap/colmap) | [Preserve target coordinates when downsampling homography warps](https://github.com/colmap/colmap/pull/4880) |
-| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: avoid padding divisible dimensions in CLAHE](https://github.com/opencv/opencv/pull/30304) |
 
 <details>
 <summary><strong>Active pull requests (4)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
-| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Stop AutoBatch probing larger batches once one exceeds GPU memory](https://github.com/ultralytics/ultralytics/pull/27481) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | [fix(tools): check the routed path against the app_api blocklist](https://github.com/odysseus-dev/odysseus/pull/6523) |
