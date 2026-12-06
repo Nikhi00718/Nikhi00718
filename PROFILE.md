@@ -42,6 +42,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 | Project | Contribution |
 | --- | --- |
+| [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): preserve inherited aliases past erased class fields](https://github.com/morluto/rea/pull/5040) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Stop AutoBatch probing larger batches once one exceeds GPU memory](https://github.com/ultralytics/ultralytics/pull/27481) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): rig export keeps a member's compaction strategy, mechanic and cold start](https://github.com/mvschwarz/openrig/pull/4116) |
@@ -49,7 +50,6 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when more commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/3853) |
 | [roboflow/trackers](https://github.com/roboflow/trackers) | [fix(cli): describe commands and options in --help from their docstrings](https://github.com/roboflow/trackers/pull/670) |
 | [roboflow/trackers](https://github.com/roboflow/trackers) | [fix(eval): score a results file with no rows instead of aborting](https://github.com/roboflow/trackers/pull/659) |
-| [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): preserve inherited aliases past erased class fields](https://github.com/morluto/rea/pull/5040) |
 | [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): report path data records as route candidates](https://github.com/morluto/rea/pull/6360) |
 | [Lightning-AI/pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | [Fix CombinedLoader max_size_cycle with empty iterable](https://github.com/Lightning-AI/pytorch-lightning/pull/21894) |
 | [roboflow/supervision](https://github.com/roboflow/supervision) | [fix(metrics): evaluate compact masks without full-image arrays](https://github.com/roboflow/supervision/pull/3000) |
