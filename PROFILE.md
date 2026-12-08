@@ -147,6 +147,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Keep tiled NMS class offsets in FP32](https://github.com/ultralytics/ultralytics/pull/27247) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent validation label collisions across image subfolders](https://github.com/ultralytics/ultralytics/pull/27246) |
 | [kornia/kornia](https://github.com/kornia/kornia) | [feat(geometry): broadcast singleton rotation matrix batches](https://github.com/kornia/kornia/pull/6413) |
+| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | [Java: clean up string tensor conversion failures](https://github.com/microsoft/onnxruntime/pull/31827) |
 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | [fix(gateway): preserve async A2A terminal states](https://github.com/future-agi/future-agi/pull/2196) |
 | [scikit-learn-contrib/imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) | [[MRG] ENH Add native Polars input and output support for samplers](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1225) |
 | [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | [fix: handle Yahoo Finance rate limits in stock agent](https://github.com/ashishpatel26/500-AI-Agents-Projects/pull/179) |
@@ -155,7 +156,6 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [google/flatbuffers](https://github.com/google/flatbuffers) | [[Python] Fix FlexBuffers encoding outside the float32 range](https://github.com/google/flatbuffers/pull/9292) |
 | [kornia/kornia](https://github.com/kornia/kornia) | [fix(losses): bound MPS mutual-information histogram contractions](https://github.com/kornia/kornia/pull/6412) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Read the first frame and every vid_stride-th frame after it in video files](https://github.com/ultralytics/ultralytics/pull/26940) |
-| [opencv/opencv_contrib](https://github.com/opencv/opencv_contrib) | [rgbd: avoid unaligned SIMD stores in LineMOD](https://github.com/opencv/opencv_contrib/pull/4187) |
 
 </details>
 
