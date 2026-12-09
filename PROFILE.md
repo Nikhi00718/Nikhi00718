@@ -36,7 +36,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**84 merged · 4 active · 12 closed without merge**
+**80 merged · 8 active · 12 closed without merge**
 
 ### Merged
 
@@ -122,17 +122,17 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(terminal): number a re-opened Herdr view instead of duplicating its name](https://github.com/mvschwarz/openrig/pull/1637) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(refocus): label a retried post-compaction refocus as a retry](https://github.com/mvschwarz/openrig/pull/1635) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): report workflow wake recovery attempts truthfully](https://github.com/mvschwarz/openrig/pull/1626) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): give recurring watchdog fires distinct delivery identities](https://github.com/mvschwarz/openrig/pull/1583) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): recover workflow wakes through their durable intents](https://github.com/mvschwarz/openrig/pull/1582) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): reject independent readiness changes before compaction](https://github.com/mvschwarz/openrig/pull/1368) |
-| [colmap/colmap](https://github.com/colmap/colmap) | [Preserve target coordinates when downsampling homography warps](https://github.com/colmap/colmap/pull/4880) |
 
 <details>
-<summary><strong>Active pull requests (4)</strong></summary>
+<summary><strong>Active pull requests (8)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent case-only prediction output collisions](https://github.com/ultralytics/ultralytics/pull/27638) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
+| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning](https://github.com/opencv/opencv/pull/30303) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | [fix(tools): check the routed path against the app_api blocklist](https://github.com/odysseus-dev/odysseus/pull/6523) |
