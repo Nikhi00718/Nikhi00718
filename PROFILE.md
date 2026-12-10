@@ -36,12 +36,13 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**80 merged · 8 active · 12 closed without merge**
+**79 merged · 9 active · 12 closed without merge**
 
 ### Merged
 
 | Project | Contribution |
 | --- | --- |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
 | [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): preserve inherited aliases past erased class fields](https://github.com/morluto/rea/pull/5040) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Stop AutoBatch probing larger batches once one exceeds GPU memory](https://github.com/ultralytics/ultralytics/pull/27481) |
@@ -120,15 +121,14 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): skip the thin-transcript note when a small --tail returns every line asked for](https://github.com/mvschwarz/openrig/pull/1682) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(refocus): cap the failure reason in a retried refocus label](https://github.com/mvschwarz/openrig/pull/1651) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(terminal): number a re-opened Herdr view instead of duplicating its name](https://github.com/mvschwarz/openrig/pull/1637) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(refocus): label a retried post-compaction refocus as a retry](https://github.com/mvschwarz/openrig/pull/1635) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): report workflow wake recovery attempts truthfully](https://github.com/mvschwarz/openrig/pull/1626) |
 
 <details>
-<summary><strong>Active pull requests (8)</strong></summary>
+<summary><strong>Active pull requests (9)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Allow mixup CopyPaste on background images](https://github.com/ultralytics/ultralytics/pull/27671) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Preserve batch label tensors when plotting mosaics](https://github.com/ultralytics/ultralytics/pull/27670) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent case-only prediction output collisions](https://github.com/ultralytics/ultralytics/pull/27638) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
 | [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning](https://github.com/opencv/opencv/pull/30303) |
