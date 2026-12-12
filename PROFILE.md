@@ -127,6 +127,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 | Project | Contribution |
 | --- | --- |
+| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | [fix(tools): check the routed path against the app_api blocklist](https://github.com/odysseus-dev/odysseus/pull/6523) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Allow mixup CopyPaste on background images](https://github.com/ultralytics/ultralytics/pull/27671) |
@@ -135,7 +136,6 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning](https://github.com/opencv/opencv/pull/30303) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
-| [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | [fix(tools): check the routed path against the app_api blocklist](https://github.com/odysseus-dev/odysseus/pull/6523) |
 
 </details>
 
