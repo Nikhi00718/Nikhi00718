@@ -36,12 +36,14 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**79 merged · 8 active · 13 closed without merge**
+**81 merged · 6 active · 13 closed without merge**
 
 ### Merged
 
 | Project | Contribution |
 | --- | --- |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Preserve batch label tensors when plotting mosaics](https://github.com/ultralytics/ultralytics/pull/27670) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent case-only prediction output collisions](https://github.com/ultralytics/ultralytics/pull/27638) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
 | [morluto/rea](https://github.com/morluto/rea) | [fix(javascript): preserve inherited aliases past erased class fields](https://github.com/morluto/rea/pull/5040) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a forked seat keeps its source's effort, launch wrapper, limits and env](https://github.com/mvschwarz/openrig/pull/4118) |
@@ -123,14 +125,12 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(terminal): number a re-opened Herdr view instead of duplicating its name](https://github.com/mvschwarz/openrig/pull/1637) |
 
 <details>
-<summary><strong>Active pull requests (8)</strong></summary>
+<summary><strong>Active pull requests (6)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
-| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Allow mixup CopyPaste on background images](https://github.com/ultralytics/ultralytics/pull/27671) |
-| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Preserve batch label tensors when plotting mosaics](https://github.com/ultralytics/ultralytics/pull/27670) |
-| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent case-only prediction output collisions](https://github.com/ultralytics/ultralytics/pull/27638) |
+| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
