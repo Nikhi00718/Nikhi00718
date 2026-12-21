@@ -36,7 +36,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**81 merged · 6 active · 13 closed without merge**
+**80 merged · 5 active · 15 closed without merge**
 
 ### Merged
 
@@ -122,14 +122,12 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): accept a rig name in rig shrink and rig expand](https://github.com/mvschwarz/openrig/pull/1683) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): skip the thin-transcript note when a small --tail returns every line asked for](https://github.com/mvschwarz/openrig/pull/1682) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(refocus): cap the failure reason in a retried refocus label](https://github.com/mvschwarz/openrig/pull/1651) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(terminal): number a re-opened Herdr view instead of duplicating its name](https://github.com/mvschwarz/openrig/pull/1637) |
 
 <details>
-<summary><strong>Active pull requests (6)</strong></summary>
+<summary><strong>Active pull requests (5)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
-| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Allow mixup CopyPaste on background images](https://github.com/ultralytics/ultralytics/pull/27671) |
 | [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
@@ -139,10 +137,12 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 </details>
 
 <details>
-<summary><strong>Closed without merge (13)</strong></summary>
+<summary><strong>Closed without merge (15)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
+| [pallets/jinja](https://github.com/pallets/jinja) | [[rejected AI] Preserve empty strings in indent(first=True)](https://github.com/pallets/jinja/pull/2265) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Allow mixup CopyPaste on background images](https://github.com/ultralytics/ultralytics/pull/27671) |
 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | [fix(tools): check the routed path against the app_api blocklist](https://github.com/odysseus-dev/odysseus/pull/6523) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Keep tiled NMS class offsets in FP32](https://github.com/ultralytics/ultralytics/pull/27247) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent validation label collisions across image subfolders](https://github.com/ultralytics/ultralytics/pull/27246) |
