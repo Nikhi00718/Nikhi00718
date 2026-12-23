@@ -36,12 +36,15 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**80 merged · 5 active · 15 closed without merge**
+**82 merged · 3 active · 15 closed without merge**
 
 ### Merged
 
 | Project | Contribution |
 | --- | --- |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
+| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: avoid padding divisible dimensions in CLAHE](https://github.com/opencv/opencv/pull/30304) |
+| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Preserve batch label tensors when plotting mosaics](https://github.com/ultralytics/ultralytics/pull/27670) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent case-only prediction output collisions](https://github.com/ultralytics/ultralytics/pull/27638) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
@@ -121,15 +124,12 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): report a shared rig name as rig_ambiguous JSON in rig restore status --json](https://github.com/mvschwarz/openrig/pull/1686) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): accept a rig name in rig shrink and rig expand](https://github.com/mvschwarz/openrig/pull/1683) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): skip the thin-transcript note when a small --tail returns every line asked for](https://github.com/mvschwarz/openrig/pull/1682) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(refocus): cap the failure reason in a retried refocus label](https://github.com/mvschwarz/openrig/pull/1651) |
 
 <details>
-<summary><strong>Active pull requests (5)</strong></summary>
+<summary><strong>Active pull requests (3)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
 | [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
