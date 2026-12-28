@@ -43,8 +43,8 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | Project | Contribution |
 | --- | --- |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
-| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: avoid padding divisible dimensions in CLAHE](https://github.com/opencv/opencv/pull/30304) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
+| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: avoid padding divisible dimensions in CLAHE](https://github.com/opencv/opencv/pull/30304) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Preserve batch label tensors when plotting mosaics](https://github.com/ultralytics/ultralytics/pull/27670) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Prevent case-only prediction output collisions](https://github.com/ultralytics/ultralytics/pull/27638) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): a seat added to a pod later takes the pod's cold_start](https://github.com/mvschwarz/openrig/pull/4322) |
