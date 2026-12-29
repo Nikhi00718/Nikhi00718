@@ -36,7 +36,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**82 merged · 3 active · 15 closed without merge**
+**77 merged · 8 active · 15 closed without merge**
 
 ### Merged
 
@@ -119,17 +119,17 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): size rig snapshot list columns to their values](https://github.com/mvschwarz/openrig/pull/1707) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): say a rig wasn't found in rig ps --host --rig, and list it in the exit codes](https://github.com/mvschwarz/openrig/pull/1706) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): say a rig wasn't found when rig ps --rig names no rig](https://github.com/mvschwarz/openrig/pull/1690) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): resolve a rig name in the MCP tools that take a rig](https://github.com/mvschwarz/openrig/pull/1689) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): accept a rig name in rig archive, rig unarchive and rig release](https://github.com/mvschwarz/openrig/pull/1688) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): report a shared rig name as rig_ambiguous JSON in rig restore status --json](https://github.com/mvschwarz/openrig/pull/1686) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): accept a rig name in rig shrink and rig expand](https://github.com/mvschwarz/openrig/pull/1683) |
-| [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): skip the thin-transcript note when a small --tail returns every line asked for](https://github.com/mvschwarz/openrig/pull/1682) |
 
 <details>
-<summary><strong>Active pull requests (3)</strong></summary>
+<summary><strong>Active pull requests (8)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
+| [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Keep distributional DQN projections within the atom support](https://github.com/pytorch/rl/pull/5021) |
+| [tslearn-team/tslearn](https://github.com/tslearn-team/tslearn) | [[MRG] Stabilize Soft-DTW gradients at large accumulated costs](https://github.com/tslearn-team/tslearn/pull/935) |
+| [qubvel-org/segmentation_models.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | [Fix Lovasz loss and gradients for half and double precision](https://github.com/qubvel-org/segmentation_models.pytorch/pull/1499) |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Keep `persist` local to each tracking stream](https://github.com/ultralytics/ultralytics/pull/28068) |
+| [mikedh/trimesh](https://github.com/mikedh/trimesh) | [Keep first ray hits consistent across direction scales](https://github.com/mikedh/trimesh/pull/2827) |
 | [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
