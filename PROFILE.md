@@ -126,11 +126,11 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 | Project | Contribution |
 | --- | --- |
+| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Keep distributional DQN projections within the atom support](https://github.com/pytorch/rl/pull/5021) |
 | [tslearn-team/tslearn](https://github.com/tslearn-team/tslearn) | [[MRG] Stabilize Soft-DTW gradients at large accumulated costs](https://github.com/tslearn-team/tslearn/pull/935) |
 | [qubvel-org/segmentation_models.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | [Fix Lovasz loss and gradients for half and double precision](https://github.com/qubvel-org/segmentation_models.pytorch/pull/1499) |
 | [mikedh/trimesh](https://github.com/mikedh/trimesh) | [Keep first ray hits consistent across direction scales](https://github.com/mikedh/trimesh/pull/2827) |
-| [opencv/opencv](https://github.com/opencv/opencv) | [imgproc: preserve scalar precision in 16-bit histogram binning 🤖🤖🤖](https://github.com/opencv/opencv/pull/30303) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
 
