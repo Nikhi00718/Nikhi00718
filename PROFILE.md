@@ -36,12 +36,13 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 
 <!-- OSS-CONTRIBUTIONS:START -->
 
-**78 merged · 7 active · 15 closed without merge**
+**79 merged · 6 active · 15 closed without merge**
 
 ### Merged
 
 | Project | Contribution |
 | --- | --- |
+| [mikedh/trimesh](https://github.com/mikedh/trimesh) | [Keep first ray hits consistent across direction scales](https://github.com/mikedh/trimesh/pull/2827) |
 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | [Track several streams at once with one model](https://github.com/ultralytics/ultralytics/pull/28068) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(daemon): keep same-named agent sources separate in bundles](https://github.com/mvschwarz/openrig/pull/4697) |
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): return JSON when stream commands cannot reach the daemon](https://github.com/mvschwarz/openrig/pull/4696) |
@@ -122,7 +123,7 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [mvschwarz/openrig](https://github.com/mvschwarz/openrig) | [fix(cli): say a rig wasn't found when rig ps --rig names no rig](https://github.com/mvschwarz/openrig/pull/1690) |
 
 <details>
-<summary><strong>Active pull requests (7)</strong></summary>
+<summary><strong>Active pull requests (6)</strong></summary>
 
 | Project | Contribution |
 | --- | --- |
@@ -130,7 +131,6 @@ I contribute focused bug fixes and regression tests to machine-learning and comp
 | [pytorch/rl](https://github.com/pytorch/rl) | [[BugFix] Keep distributional DQN projections within the atom support](https://github.com/pytorch/rl/pull/5021) |
 | [tslearn-team/tslearn](https://github.com/tslearn-team/tslearn) | [[MRG] Stabilize Soft-DTW gradients at large accumulated costs](https://github.com/tslearn-team/tslearn/pull/935) |
 | [qubvel-org/segmentation_models.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | [Fix Lovasz loss and gradients for half and double precision](https://github.com/qubvel-org/segmentation_models.pytorch/pull/1499) |
-| [mikedh/trimesh](https://github.com/mikedh/trimesh) | [Keep first ray hits consistent across direction scales](https://github.com/mikedh/trimesh/pull/2827) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [[Bugfix] Return bound ephemeral port when VLLM_PORT is zero](https://github.com/vllm-project/vllm/pull/58696) |
 | [scikit-image/scikit-image](https://github.com/scikit-image/scikit-image) | [Fix marching cubes ties at isosurface values](https://github.com/scikit-image/scikit-image/pull/8275) |
 
